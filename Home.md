@@ -13,7 +13,8 @@
  6.   [Datenstrukturen](#1-Datenstrukturen-)  
  7.   [Szenarien](#1-Szenarien-)  
  8.   [Use-Cases](#1-Use-Cases-)  
- 9.   [Ressourcen](#1-Ressourcen-)  
+ 9.   [Ressourcen](#1-Ressourcen-) 
+ 
 10.   [Funktionalität](#1-Funktionalität-)  
 11.   [Prototyp](#1-Prototyp-)  
 12.   [Probleme und Lösungen](#1-Probleme und Lösungen-)  
