@@ -19,4 +19,4 @@
 12.   [Probleme und Lösungen](#1-Probleme und Lösungen-)  
 13.   [Fazit](#1-Fazit-)  
 14.   [Arbeitsmatrix](#1-Arbeitsmatrix-)  
-15.   [Quelllen](#1-Quellen++++++-)  
+15.   [Quelllen](#1-Quellen-)  
