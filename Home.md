@@ -1,7 +1,7 @@
 ##Autoren
-* [Aysenur Cavusoglu]
-* [Esranur Bulut]
-* [Mar Schwott]
+* [Aysenur Cavusoglu](/aysnrc)
+* [Esranur Bulut](/EsranurB)
+* [Mark Schwott](/Maxim2013)
 
 
 #Inhaltsverzeichnis
