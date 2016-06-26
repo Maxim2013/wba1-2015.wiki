@@ -5,9 +5,9 @@
 
 
 #Inhaltsverzeichnis
-1  [Einleitung](#1-Einleitung-)  
-
-_**# ## STAKEHOLDER **_
+1.   [Einleitung](#1-Einleitung-)  
+2.   [Stakeholder](#1-Stakeholder-)  
+3    [Kommunikationsparadigmen](#1-Kommunikationsparadigmen-)  
 _**# ## KOMMUNIKATIONSPARADIGMEN **_
 _**# ## SYNCHRONE KOMMUNIKATION **_
 _**# ## ASYNCHRONE KOMMUNIKATION **_
