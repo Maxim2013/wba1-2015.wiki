@@ -5,7 +5,7 @@
 
 
 #Inhaltsverzeichnis
- 1.   [Einleitung](#1-Einleitung-)  
+ 1.   [Idee](#1-Idee-)  
  1.   [Stakeholder](#2-Stakeholder-)  
  1.   [Kommunikationsparadigmen](#3-Kommunikationsparadigmen-)  
  1.   [Synchrone Kommunikation](#4-Synchrone Kommunikation-)  
