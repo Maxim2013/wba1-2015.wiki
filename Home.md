@@ -5,8 +5,8 @@
 
 
 #Inhaltsverzeichnis
-[Einleitung](#1-Einleitung-)  
-_**# ## EINLEITUNG **_
+1  [Einleitung](#1-Einleitung-)  
+
 _**# ## STAKEHOLDER **_
 _**# ## KOMMUNIKATIONSPARADIGMEN **_
 _**# ## SYNCHRONE KOMMUNIKATION **_
